@@ -1,0 +1,21 @@
+{
+  "customers": {
+    "1": {
+      "id": 1,
+      "first_name": "Amanda",
+      "last_name": "NDRI"
+    }
+  },
+  "accounts": {
+    "100000": {
+      "number": 100000,
+      "customer_id": 1,
+      "type": "checking",
+      "balance": 0.0
+    }
+  },
+  "meta": {
+    "customer_seq": 2,
+    "account_seq": 100001
+  }
+}
